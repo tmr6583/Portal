@@ -89,7 +89,7 @@ Os cards ficam em uma grade definida na classe `.grid` de `index.html`:
 
 | Largura da tela | Colunas |
 |---|---|
-| Acima de 1100px | 5 (todos os cards na mesma linha) |
+| Acima de 1100px | 6 (todos os cards na mesma linha) |
 | 601px a 1100px | 3 |
 | 381px a 600px | 2 |
 | Até 380px | 1 |
