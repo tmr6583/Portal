@@ -73,6 +73,11 @@ Todos os links usam o domínio `https://betinalimpeza.com.br`.
      - Maria Eduarda: `https://betinalimpeza.com.br/catalogo/mariaeduarda`
    - Ícone: `fa-book-open`
 
+6. **Indicadores**
+   - URL: `https://pinkelk408.grafana.net/public-dashboards/2a3c14aedffa4dbbab0239a928ce292e?theme=light`
+   - Função: gráficos e indicadores de acompanhamento (Grafana).
+   - Ícone: `fa-chart-column`
+
 ## Cabeçalho
 
 - O logo no topo da página é um link para `https://betinalimpeza.com.br/`.
