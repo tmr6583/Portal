@@ -82,6 +82,11 @@ Todos os links usam o domínio `https://betinalimpeza.com.br`.
 
 - O logo no topo da página é um link para `https://betinalimpeza.com.br/`.
 - O subtítulo "Portal de Serviços Internos" é apenas texto.
+- O cabeçalho e os cards possuem layout compacto para acomodar a seção de contatos na mesma visualização.
+
+## Contatos
+
+Abaixo da grade de serviços, o portal exibe a seção **Contatos** com a tabela de **Telefonia, WhatsApp e E-mails** (links `tel:` e `mailto:` para Silvana, Adriana, Duda, Simone, Sérgio, Geral e Thiago).
 
 ## Layout e responsividade
 

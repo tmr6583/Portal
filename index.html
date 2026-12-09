@@ -50,7 +50,7 @@
     /* ── Header ───────────────────────────────────────────────── */
     header {
       background: linear-gradient(160deg, var(--blue-dark) 0%, var(--blue-mid) 60%, var(--blue-light) 100%);
-      padding: 48px 24px 56px;
+      padding: 11px 20px 13px;
       text-align: center;
       position: relative;
       overflow: hidden;
@@ -66,14 +66,14 @@
       pointer-events: none;
     }
     header::before {
-      width: 380px; height: 380px;
+      width: 155px; height: 155px;
       background: var(--blue-light);
-      top: -140px; right: -80px;
+      top: -65px; right: -35px;
     }
     header::after {
-      width: 220px; height: 220px;
+      width: 100px; height: 100px;
       background: var(--blue-light);
-      bottom: -80px; left: -60px;
+      bottom: -40px; left: -30px;
     }
 
     .header-bubble {
@@ -83,9 +83,9 @@
       background: #6DC8F3;
       pointer-events: none;
     }
-    .header-bubble.b1 { width:100px; height:100px; top:20px; left:12%; }
-    .header-bubble.b2 { width:60px;  height:60px;  top:50px; left:22%; }
-    .header-bubble.b3 { width:140px; height:140px; bottom:-30px; right:15%; }
+    .header-bubble.b1 { width:45px; height:45px; top:8px; left:12%; }
+    .header-bubble.b2 { width:26px; height:26px; top:20px; left:22%; }
+    .header-bubble.b3 { width:60px; height:60px; bottom:-14px; right:15%; }
 
     .logo-wrap {
       position: relative;
@@ -93,29 +93,29 @@
     }
 
     .logo-wrap img {
-      width: clamp(200px, 38vw, 340px);
+      width: clamp(80px, 14vw, 122px);
       height: auto;
-      filter: drop-shadow(0 4px 18px rgba(0,0,0,.30));
+      filter: drop-shadow(0 4px 14px rgba(0,0,0,.28));
       display: block;
       margin: 0 auto;
     }
 
     .header-sub {
-      margin-top: 18px;
-      font-size: .85rem;
+      margin-top: 5px;
+      font-size: .68rem;
       font-weight: 500;
-      letter-spacing: .18em;
+      letter-spacing: .16em;
       text-transform: uppercase;
-      color: rgba(255,255,255,.65);
+      color: rgba(255,255,255,.70);
     }
 
     /* yellow underline accent — echoes the ribbon in the logo */
     .accent-bar {
-      width: 72px;
-      height: 4px;
+      width: 36px;
+      height: 2px;
       background: linear-gradient(90deg, var(--yellow), var(--yellow-dark));
       border-radius: 2px;
-      margin: 14px auto 0;
+      margin: 5px auto 0;
     }
 
     /* ── Main ─────────────────────────────────────────────────── */
@@ -124,7 +124,7 @@
       width: 100%;
       max-width: 1600px;
       margin: 0 auto;
-      padding: 56px 24px 64px;
+      padding: 28px 20px 38px;
     }
 
     .section-title {
@@ -133,7 +133,7 @@
       letter-spacing: .06em;
       text-transform: uppercase;
       color: var(--blue-mid);
-      margin-bottom: 32px;
+      margin-bottom: 24px;
       display: flex;
       align-items: center;
       gap: 12px;
@@ -149,20 +149,20 @@
     .grid {
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 22px;
+      gap: 18px;
     }
 
     .card {
       background: var(--white);
       border-radius: var(--radius);
       border: 1.5px solid var(--border);
-      padding: 32px 22px 28px;
+      padding: 16px 16px 14px;
       text-decoration: none;
       color: inherit;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 14px;
+      gap: 8px;
       box-shadow: var(--shadow-sm);
       transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
       position: relative;
@@ -189,14 +189,14 @@
     .card:hover::before { transform: scaleX(1); }
 
     .card-icon {
-      width: 52px; height: 52px;
-      border-radius: 12px;
+      width: 34px; height: 34px;
+      border-radius: 9px;
       background: linear-gradient(135deg, var(--blue-dark), var(--blue-mid));
       display: flex; align-items: center; justify-content: center;
       color: var(--white);
-      font-size: 1.35rem;
+      font-size: 1rem;
       flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(11,61,143,.25);
+      box-shadow: 0 3px 10px rgba(11,61,143,.22);
       transition: transform var(--transition);
     }
     .card:hover .card-icon { transform: scale(1.08); }
@@ -211,22 +211,22 @@
     .card-body { flex: 1; }
 
     .card-name {
-      font-size: 1rem;
+      font-size: .95rem;
       font-weight: 700;
       color: var(--text-main);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
       line-height: 1.25;
     }
 
     .card-desc {
-      font-size: .82rem;
+      font-size: .78rem;
       font-weight: 400;
       color: var(--text-muted);
-      line-height: 1.55;
+      line-height: 1.4;
     }
 
     .card-arrow {
-      margin-top: 4px;
+      margin-top: 2px;
       font-size: .78rem;
       font-weight: 600;
       color: var(--blue-light);
@@ -252,7 +252,7 @@
       background: var(--blue-pale);
       border: 1.5px solid var(--border);
       border-radius: 999px;
-      padding: 5px 12px;
+      padding: 4px 10px;
       text-decoration: none;
       transition: background var(--transition), color var(--transition), border-color var(--transition);
     }
@@ -262,12 +262,80 @@
       color: var(--white);
     }
 
+    /* ── Contacts Section ─────────────────────────────────────── */
+    .contacts-section {
+      margin-top: 34px;
+    }
+
+    .contacts-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .contacts-table-wrap {
+      overflow-x: auto;
+    }
+
+    .contacts-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .88rem;
+    }
+
+    .contacts-table th {
+      background: var(--blue-pale);
+      color: var(--blue-dark);
+      text-align: left;
+      padding: 10px 14px;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      border-bottom: 1.5px solid var(--border);
+      white-space: nowrap;
+    }
+
+    .contacts-table td {
+      padding: 9px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-main);
+      vertical-align: middle;
+    }
+
+    .contacts-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contacts-table tbody tr:hover {
+      background: rgba(234, 244, 255, .45);
+    }
+
+    .contact-link {
+      color: var(--blue-mid);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color var(--transition);
+    }
+
+    .contact-link:hover {
+      color: var(--blue-dark);
+      text-decoration: underline;
+    }
+
+    .contact-type {
+      color: var(--text-muted);
+      font-size: .84rem;
+    }
+
     /* ── Footer ───────────────────────────────────────────────── */
     footer {
       background: var(--blue-dark);
       color: rgba(255,255,255,.55);
       text-align: center;
-      padding: 22px 24px;
+      padding: 16px 20px;
       font-size: .8rem;
       font-weight: 400;
       letter-spacing: .02em;
@@ -279,10 +347,12 @@
       .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     @media (max-width: 600px) {
-      header { padding: 36px 16px 44px; }
-      main { padding: 36px 16px 48px; }
-      .grid { grid-template-columns: 1fr 1fr; gap: 14px; }
-      .card { padding: 22px 14px 18px; }
+      header { padding: 10px 14px 12px; }
+      main { padding: 22px 14px 28px; }
+      .grid { grid-template-columns: 1fr 1fr; gap: 11px; }
+      .card { padding: 14px 12px 12px; }
+      .contacts-table th,
+      .contacts-table td { padding: 8px 10px; font-size: .82rem; }
     }
     @media (max-width: 380px) {
       .grid { grid-template-columns: 1fr; }
@@ -384,6 +454,68 @@
       </a>
 
     </div>
+
+    <section class="contacts-section">
+      <h2 class="section-title">Contatos</h2>
+      <div class="contacts-card">
+        <div class="contacts-table-wrap">
+          <table class="contacts-table">
+            <thead>
+              <tr>
+                <th>Responsável / Setor</th>
+                <th>Número</th>
+                <th>Tipo / Uso</th>
+                <th>E-mail</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Silvana</strong></td>
+                <td><a class="contact-link" href="tel:+5524988541098">(24) 98854-1098</a></td>
+                <td class="contact-type">Móvel / WhatsApp</td>
+                <td class="contact-type">—</td>
+              </tr>
+              <tr>
+                <td><strong>Adriana</strong></td>
+                <td><a class="contact-link" href="tel:+5524988541099">(24) 98854-1099</a></td>
+                <td class="contact-type">Móvel / WhatsApp 2</td>
+                <td><a class="contact-link" href="mailto:vendasbetina@betinalimpeza.com.br">vendasbetina@betinalimpeza.com.br</a></td>
+              </tr>
+              <tr>
+                <td><strong>Duda</strong></td>
+                <td><a class="contact-link" href="tel:+5524988541101">(24) 98854-1101</a></td>
+                <td class="contact-type">Móvel / WhatsApp 2</td>
+                <td><a class="contact-link" href="mailto:vendas02@betinalimpeza.com.br">vendas02@betinalimpeza.com.br</a></td>
+              </tr>
+              <tr>
+                <td><strong>Simone</strong></td>
+                <td><a class="contact-link" href="tel:+5524992298532">(24) 99229-8532</a></td>
+                <td class="contact-type">Móvel / WhatsApp</td>
+                <td><a class="contact-link" href="mailto:vendas01@betinalimpeza.com.br">vendas01@betinalimpeza.com.br</a></td>
+              </tr>
+              <tr>
+                <td><strong>Sérgio</strong></td>
+                <td><a class="contact-link" href="tel:+5524992778436">(24) 99277-8436</a></td>
+                <td class="contact-type">Móvel</td>
+                <td><a class="contact-link" href="mailto:compras@betinalimpeza.com.br">compras@betinalimpeza.com.br</a></td>
+              </tr>
+              <tr>
+                <td><strong>Geral</strong></td>
+                <td><a class="contact-link" href="tel:+552422226198">(24) 2222-6198</a></td>
+                <td class="contact-type">Fixo</td>
+                <td><a class="contact-link" href="mailto:contato@betinalimpeza.com.br">contato@betinalimpeza.com.br</a></td>
+              </tr>
+              <tr>
+                <td><strong>Thiago</strong></td>
+                <td class="contact-type">—</td>
+                <td class="contact-type">Diretoria</td>
+                <td><a class="contact-link" href="mailto:thiago@betinalimpeza.com.br">thiago@betinalimpeza.com.br</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ══════════════════════════════════════════════════════════
