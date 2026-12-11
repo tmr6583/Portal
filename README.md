@@ -9,7 +9,7 @@ Portal estático que centraliza o acesso aos sistemas internos da Betina Soluç�
 | Endereço publicado | https://tmr6583.github.io/Portal/ |
 | Hospedagem | GitHub Pages |
 | Branch publicada | `5.0` (pasta raiz) |
-| Versão atual | `v5.1.0` ([release](https://github.com/tmr6583/Portal/releases/tag/v5.1.0)) |
+| Versão atual | `v5.2.0` ([release](https://github.com/tmr6583/Portal/releases/tag/v5.2.0)) |
 | Publicação | Automática a cada push na branch `5.0` |
 
 O domínio `https://betinalimpeza.com.br` é outro site, hospedado em VPS, e não é alterado por este repositório. Os links dos cards apontam para ele.
@@ -79,7 +79,7 @@ Todos os links usam o domínio `https://betinalimpeza.com.br`.
    - Ícone: `fa-chart-column`
 
 7. **Prospector**
-   - URL: `https://betinalimpeza.com.br/prospector/`
+   - URL: `https://betinalimpeza.com.br/prospector/` (hospedado no betinavps desde 11-12-2026)
    - Função: prospecção B2B (empresas da região, contatos e prioridade A a D). Exige login do Prospector.
    - Ícone: `fa-magnifying-glass-location`
 
@@ -142,6 +142,7 @@ Para um cartão com vários links:
 
 ## Histórico de versões
 
+- `v5.2.0`: card Prospector agora aponta para o servidor do betinavps (`/prospector/`, no ar desde 11-12-2026). Sem mudança de layout.
 - `v5.1.0`: card Prospector (`/prospector/`), grade de 7 colunas (4 entre 1101px e 1300px).
 - `v5.0.0`: Catálogo, layout de 5 colunas, logo com link, links atualizados para `betinalimpeza.com.br` e publicação no GitHub Pages.
 
