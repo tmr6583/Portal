@@ -148,7 +148,7 @@
     /* ── Card Grid ────────────────────────────────────────────── */
     .grid {
       display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
+      grid-template-columns: repeat(7, minmax(0, 1fr));
       gap: 18px;
     }
 
@@ -343,6 +343,10 @@
     footer strong { color: rgba(255,255,255,.85); font-weight: 600; }
 
     /* ── Responsive ───────────────────────────────────────────── */
+    @media (max-width: 1300px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
     @media (max-width: 1100px) {
       .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
@@ -449,6 +453,16 @@
         <div class="card-body">
           <div class="card-name">Indicadores</div>
           <div class="card-desc">Gráficos e indicadores de acompanhamento.</div>
+        </div>
+        <div class="card-arrow">Acessar <i class="fa-solid fa-arrow-right"></i></div>
+      </a>
+
+      <!-- Card 7 — Prospector -->
+      <a href="https://betinalimpeza.com.br/prospector/" class="card">
+        <div class="card-icon"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+        <div class="card-body">
+          <div class="card-name">Prospector</div>
+          <div class="card-desc">Prospecção de novos clientes: empresas da região, contatos e prioridade.</div>
         </div>
         <div class="card-arrow">Acessar <i class="fa-solid fa-arrow-right"></i></div>
       </a>

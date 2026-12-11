@@ -9,7 +9,7 @@ Portal estático que centraliza o acesso aos sistemas internos da Betina Soluç�
 | Endereço publicado | https://tmr6583.github.io/Portal/ |
 | Hospedagem | GitHub Pages |
 | Branch publicada | `5.0` (pasta raiz) |
-| Versão atual | `v5.0.0` ([release](https://github.com/tmr6583/Portal/releases/tag/v5.0.0)) |
+| Versão atual | `v5.1.0` ([release](https://github.com/tmr6583/Portal/releases/tag/v5.1.0)) |
 | Publicação | Automática a cada push na branch `5.0` |
 
 O domínio `https://betinalimpeza.com.br` é outro site, hospedado em VPS, e não é alterado por este repositório. Os links dos cards apontam para ele.
@@ -78,6 +78,11 @@ Todos os links usam o domínio `https://betinalimpeza.com.br`.
    - Função: gráficos e indicadores de acompanhamento (Grafana).
    - Ícone: `fa-chart-column`
 
+7. **Prospector**
+   - URL: `https://betinalimpeza.com.br/prospector/`
+   - Função: prospecção B2B (empresas da região, contatos e prioridade A a D). Exige login do Prospector.
+   - Ícone: `fa-magnifying-glass-location`
+
 ## Cabeçalho
 
 - O logo no topo da página é um link para `https://betinalimpeza.com.br/`.
@@ -94,14 +99,15 @@ Os cards ficam em uma grade definida na classe `.grid` de `index.html`:
 
 | Largura da tela | Colunas |
 |---|---|
-| Acima de 1100px | 6 (todos os cards na mesma linha) |
+| Acima de 1300px | 7 (todos os cards na mesma linha) |
+| 1101px a 1300px | 4 |
 | 601px a 1100px | 3 |
 | 381px a 600px | 2 |
 | Até 380px | 1 |
 
 A largura útil do conteúdo é de no máximo 1600px (`main { max-width: 1600px }`).
 
-Em telas entre 1100px e 1300px, os cards ficam estreitos, e o texto pode quebrar em mais linhas.
+Entre 1101px e 1300px a grade usa 4 colunas, para os cards não ficarem estreitos demais.
 
 ## Uso
 
@@ -126,7 +132,7 @@ Para um cartão com link único:
 1. Localize a `<div class="grid">` em `index.html`.
 2. Duplique um bloco `<a class="card">...</a>` existente.
 3. Atualize `href`, ícone, nome e descrição.
-4. Como a grade tem 5 colunas em telas largas, confira o resultado nas larguras de 1100px, 600px e 380px.
+4. Ajuste o número de colunas de `.grid` (hoje 7 em telas largas) e confira o resultado nas larguras de 1300px, 1100px, 600px e 380px.
 5. Valide a navegação clicando no novo cartão e nos demais.
 
 Para um cartão com vários links:
@@ -136,6 +142,7 @@ Para um cartão com vários links:
 
 ## Histórico de versões
 
+- `v5.1.0`: card Prospector (`/prospector/`), grade de 7 colunas (4 entre 1101px e 1300px).
 - `v5.0.0`: Catálogo, layout de 5 colunas, logo com link, links atualizados para `betinalimpeza.com.br` e publicação no GitHub Pages.
 
 ## Pontos em aberto
